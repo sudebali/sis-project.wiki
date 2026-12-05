@@ -4,3 +4,4 @@ Student Information System – C++ CLI application with PostgreSQL, running on D
 
 ## Weekly Progress Notes
 - [[Week 1 Progress]]
+- [[Week 2 Progress]]
