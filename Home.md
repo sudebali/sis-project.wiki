@@ -14,3 +14,5 @@ Student Information System – C++ CLI application with PostgreSQL, running on D
 - [[Week 1 Progress]]
 - [[Week 2 Progress]]
 - [[Week 3 Progress]]
+
+ **Status (17 Dec):** v1.0 released, milestones completed, final fresh-clone test passed (16/16 tests). Submitted to Blackboard.
